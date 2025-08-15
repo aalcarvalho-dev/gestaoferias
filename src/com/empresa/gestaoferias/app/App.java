@@ -11,7 +11,6 @@ public class App {
     private void inicia() {
         var listarFuncionarios = FuncionarioRepository.listarFuncionarios();
         FuncionarioRepository.addFuncionario(new Funcionario("natanaely fátima"));
-        FuncionarioRepository.addFuncionario(new Funcionario("123456"));
 
         listarFuncionarios.stream()
             .forEach(f -> System.out.println(f));
